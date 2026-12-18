@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:29:35.036Z",
+  "updatedAt": "2026-12-18T18:11:14.415Z",
   "playlist": {
     "name": "in rotation",
     "url": "https://open.spotify.com/playlist/5NAUBQhGeYKl5v8korGf6T",
@@ -394,6 +394,26 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273eb7bbfd72d873abf08a0a980",
       "url": "https://open.spotify.com/track/2qGvgsRsmrB0Y7Y4MmuP1M",
       "durationMs": 188095,
+      "previewUrl": null
+    },
+    {
+      "id": "0HByTSzgHgqAlYsoT1wKnS",
+      "name": "Hope & Pray",
+      "artists": "Zeke Bleu",
+      "album": "Metamorphosis",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b1f6c50f5740f4645f4d8c95",
+      "url": "https://open.spotify.com/track/0HByTSzgHgqAlYsoT1wKnS",
+      "durationMs": 169933,
+      "previewUrl": null
+    },
+    {
+      "id": "1uaoy4PJM4AF6tSBZuXJN6",
+      "name": "Lights",
+      "artists": "Kid Cudi, RAGER, A-Trak",
+      "album": "VISIONS IN THE NIGHT",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f88b47d51a9262f302476610",
+      "url": "https://open.spotify.com/track/1uaoy4PJM4AF6tSBZuXJN6",
+      "durationMs": 231689,
       "previewUrl": null
     }
   ]
